@@ -2,7 +2,7 @@
 
 A full-featured coding challenge platform built with **Next.js 13**, **TypeScript**, **MongoDB**, and **TailwindCSS**. Practice algorithmic problems, get instant feedback with automatic test case evaluation, and track your progress.
 
-**Built by [Prateek Kumar Pandey](https://github.com/)**
+**Built by [Prateek Kumar Pandey](https://github.com/prateek942)** · 🌐 **Live Demo:** [leetcode-clone-x3ej.onrender.com](https://leetcode-clone-x3ej.onrender.com/) *(Render free tier — first load may take ~30s to wake up)*
 
 ---
 
@@ -82,8 +82,8 @@ src/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/leetcode-clone.git
-   cd leetcode-clone
+   git clone https://github.com/prateek942/Leetcode-clone.git
+   cd Leetcode-clone
    ```
 
 2. **Install dependencies**
@@ -116,15 +116,15 @@ src/
 
 ---
 
-## 📸 Screenshots
+## 🏗️ Architecture Overview
 
-| Landing Page | Problem List |
-|:---:|:---:|
-| Landing page with animations | Dashboard with problem list |
-
-| Code Editor | User Profile |
-|:---:|:---:|
-| Split-pane editor with test cases | Profile with stats |
+```mermaid
+flowchart LR
+  Editor["Next.js 13 + CodeMirror Workspace"] -->|POST /api/languages/python/run & submit| API["Next.js API Routes + Auth Middleware"]
+  API -->|HMAC-SHA256 Cookie Auth| DB[("MongoDB + Mongoose")]
+  API -->|Timeout-Guarded Subprocess| Runner["Python Test-Case Evaluator"]
+  Runner -->|Pass / Fail Results| Editor
+```
 
 ---
 
@@ -194,8 +194,10 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Prateek Kumar Pandey**
 
-- GitHub: [@your-github-username](https://github.com/)
-- Email: your-email@example.com
+- Portfolio: [prateek942.github.io/Portfolio](https://prateek942.github.io/Portfolio/)
+- GitHub: [@prateek942](https://github.com/prateek942)
+- LinkedIn: [linkedin.com/in/prateek942](https://www.linkedin.com/in/prateek942/)
+- Email: [workwithprateekpandey@gmail.com](mailto:workwithprateekpandey@gmail.com)
 
 ---
 
